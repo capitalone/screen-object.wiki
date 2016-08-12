@@ -2,4 +2,5 @@
 
 ##Introduction
 
-screen-object is a wrapper on top of appium. 
+screen-object is a ruby gem. It is a wrapper on top of appium. This gem can be used to automate actions on mobile apps for both ios and android. This gem has methods that can be used to interact with elements on the screen. 
+
