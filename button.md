@@ -11,30 +11,46 @@ button api should be used as below in screen objects.
   
 ####Below methods are automatically created by using the above command
 
-    logical_name  # this method is used to click the button  
+below method is used to click the button  
+ 
+    logical_name  
+  
+below method checks for existence of the button. returns true or false  
 
-    logical_name? # this method checks for existence of the button. returns true or false
-                         
-    logical_name_enabled?       # this method checks if the button is enabled. returns true or false.  
+    logical_name?  
+ 
+below method checks if the button is enabled. returns true or false.  
+                           
+    logical_name_enabled?  
 
-    logical_name_value          # this method checks if the button is enabled. returns text for value attribute.  
+below method checks if the button is enabled. returns text for value attribute.  
+ 
+    logical_name_value  
+  
+below method scroll to the first element and click. (iOS Specific)  
+    
+    logical_name_scroll  
+              
+below method scroll to the first element with exact target  dynamic click on the element.(iOS Specific)  
+  
+    logical_name_scroll_dynamic(text)  
+  
+below method scroll to the first element with containing static text and click on the button.(Android Specific)  
 
-    logical_name_scroll             # this method scroll to the first element and click. (iOS Specific)  
+    logical_name_scroll_(text)  
 
-    logical_name_scroll_dynamic(text)  # this method scroll to the first element with exact target  dynamic
-                                                                            click on the element.(iOS Specific)  
+ 
+below method scroll to the first element with containing dynamic text and click on the button (Android Specific)  
+ 
+    logical_name_scroll_dynamic_(text)  
+  
+below method scroll to the first element with exact dynamic text and click on the button (Android Specific)   
 
-    logical_name_scroll_(text)  # this method scroll to the first element with containing static text and
-                                                           click on the button.(Android Specific)  
-
-    logical_name_scroll_dynamic_(text)  # this method scroll to the first element with containing dynamic text and
-                                                                           click on the button (Android Specific)  
-
-    logical_name_scroll_exact_(text)  # this method scroll to the first element with exact dynamic text and
-                                                                           click on the button (Android Specific)  
-
-    logical_name_scroll_dynamic_exact_(text)  # this method scroll to the first element with exact dynamic text and
-                                                                             click on the button (Android Specific)  
+    logical_name_scroll_exact_(text)  
+  
+below method scroll to the first element with exact dynamic text and click on the button (Android Specific)  
+  
+    logical_name_scroll_dynamic_exact_(text)  
 
  
 Please note that all the methods are automatically created with an extension to the logical name provided.
