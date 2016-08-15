@@ -1,13 +1,17 @@
 #WORK IN PROGRESS
-swipe(start_x, start_y, end_x, end_y, touch_count, duration)
 
-:start_x (int) — Where to start swiping, on the x axis. Default 0.
-:start_y (int) — Where to start swiping, on the y axis. Default 0.
-:end_x (int) — Where to end swiping, on the x axis. Default 0.
-:end_y (int) — Where to end swiping, on the y axis. Default 0.
-:duration (int) — How long the actual swipe takes to complete in milliseconds.
+swipe is an instance method  
 
-Best Practices
+    swipe(start_x, start_y, end_x, end_y, touch_count, duration)  
+
+    #:start_x (int) — Where to start swiping, on the x axis. Default 0.
+    #:start_y (int) — Where to start swiping, on the y axis. Default 0.
+    #:end_x (int) — Where to end swiping, on the x axis. Default 0.
+    #:end_y (int) — Where to end swiping, on the y axis. Default 0.
+    #:duration (int) — How long the actual swipe takes to complete in milliseconds.
+
+####Best Practices  
+
 Always use this method in screens or pages.
 
 scroll_down_find(locator, locator_value, num_loop) : This method is used to scroll from top to bottom until object is found.
