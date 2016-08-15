@@ -1,6 +1,3 @@
-# WORK IN PROGRESS
-###button
-
 button api should be used as below in screen objects.
 
     button(:logical_name,locator)
