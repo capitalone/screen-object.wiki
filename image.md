@@ -1,43 +1,55 @@
 #WORK IN PROGRESS
 
-image api should be used as below in screen objects.
+image api should be used as below in screen objects.  
 
-image(:logical_name,Locator)
 
-logical_name is any name that you want to give to uniquely represent a button.
-Locator is the one that you want to give to uniquely identify the element on the page. Example : name, id, accessibility id ,xpath etc..
+    image(:logical_name,Locator)  
 
-below methods are automatically created by using the above command
 
-logical_name                                    # this method is used to click on image
-logical_name?                                  # this method checks for the existence of the image. returns true or false.
+>logical_name is a name to uniquely represent a button.  
+
+
+>locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design.  
+
+
+####Below methods are automatically created by using the above command  
+
+>Below method is used to click on image
+
+    logical_name  
+
+>method checks for the existence of the image. returns true or false.  
+
+    logical_name?
  
-Please note that all the methods are automatically created with an extension to the logical name provided.
 
-Example:
+####Example:
 
-If I have a 'capitalone logo' image on the screen/page, I would define as below:
+If I have a 'logo' image on the screen, I would define as below:
 
-image(:capitalone_logo_image,"xpath~//UIImage")Below methods are automatically created
+>image(:logo_image,"xpath~//UIImage")  
 
-capitalone_logo_image
-capitalone_logo_image?
+Below methods are automatically created
+
+    logo_image  
+
+    logo_image?
  
-Usage:
+####Usage:
 
-class Login
+    class Login
  
-    image(:capitalone_logo_image,"xpath~//UIImage")
+    image(:logo_image,"xpath~//UIImage")
 
           # DSL to click on capitalone Image logo.
 
-              def click_capitalone_image
-                  capitalone_logo_image  # This method is used to click on image
+              def click_image
+                  logo_image  # This method is used to click on image
               end
 
           # DSL to check existence of capital one logo image
 
-              def check_capitalone_logo_image
-                  capitalone_logo_image? # This will return true or false based on existence of logo.
+              def check_logo_image
+                  logo_image? # This will return true or false based on existence of logo.
               end
-end
+    end
