@@ -14,4 +14,7 @@ TBD
 TBD
 
 ## Terminology
+1. screen object
+2. screen-object
+
 TBD
