@@ -72,12 +72,10 @@ Usage:
 
               def value_welcome_text
                   welcome_text_value  # This will return the text of 'value' attribute.
-              end
+              end  
 
-text(:welcome_text,"UITextField")
-logical_name_dynamic?(text) Usage:
 
-suppose 'Welcome guest' text appears on the screen for non logged in user and it changes when user logged in on the screen and appears as 'Welcome <guest_name>'. this would be treated as dynamic text since it would be changing based on guest name.
+>suppose 'Welcome guest' text appears on the screen for non logged in user and it changes when user logged in on the screen and appears as 'Welcome <guest_name>'. this would be treated as dynamic text since it would be changing based on guest name.
    
 text(:welcome_guest,"xpath~//UITextField")
 
