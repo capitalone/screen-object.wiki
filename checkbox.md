@@ -4,33 +4,51 @@ check box api should be used as below in screen objects.
 
 checkbox(:logical_name,Locator)
 
-logical_name is any name that you want to give to uniquely represent a button.
-Locator is the one that you want to give to uniquely identify the element on the page. Example : name, id, accessibility id ,xpath etc..
+>logical_name is a name to uniquely represent a button.  
 
-below methods are automatically created by using the above command
+>locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design.
 
-check_logical_name          # this method is used to check the check box.
-uncheck_logical_name      # this method is used to uncheck the check box if it is already checked.
-logical_name?                    # this method is used to check existence of check box. return true or false.
-logical_name_checked?    # this method returns true or false based on if check box is checked or not.
+####Below methods are automatically created by using the above command  
 
-Please note that all the methods are automatically created with an extension to the logical name provided.
+>this method is used to check the check box  
 
-Example:
+    check_logical_name  
 
-If I have a 'Remember Me' check box on the screen/page, I would define as below:
+>this method is used to uncheck the check box if it is already checked  
+          
+    uncheck_logical_name  
 
-checkbox(:remember_me,"xpath~//UICheckBox")
+>this method is used to check existence of check box. return true or false  
+
+    logical_name?  
+
+>this method returns true or false based on if check box is checked or not  
+
+    logical_name_checked?
+
+
+####Example
+
+>If I have a 'Remember Me' check box on the mobile screen, I would define as below:  
+
+
+    checkbox(:remember_me,"xpath~//UICheckBox")
 
 Below methods are automatically created
-check_remember_me
-uncheck_remember_me
-remember_me?
-remember_me_checked?
- 
-Usage:
 
-class Login
+check_remember_me  
+
+uncheck_remember_me  
+
+remember_me?  
+
+remember_me_checked?  
+  
+
+ 
+####Usage:
+
+    class Login
  
     checkbox(:remember_me,"xpath~//UICheckBox")
 
@@ -57,4 +75,4 @@ class Login
               def check_remember_me_checked
                     remember_me_checked? # This method will check if remember me checked?. return true or false based on checked?
               end
-end
+    end
