@@ -10,31 +10,44 @@ text_field api should be used as below in screen objects.
 
 ####Below methods are automatically created by using the above command  
 
->Below method is used to get the text from text field
-logical_name                                    # this 
-logical_name?                                  # this method checks for the existence of the text field. returns true or false.
-logical_name=argument                 # this method is used to enter value in text field
-clear_logical_name                         # this method is used to clear the value in the text field.
-logical_name_value                        # this method returns the value on the screen for this text field.
+>Below method is used to get the text from text field  
 
-Please note that all the methods are automatically created with an extension to the logical name provided.
+    logical_name  
 
-Example:
+>Below method checks for the existence of the text field. returns true or false  
 
-If I have a 'username' text field on the screen/page, I would define as below:
+    logical_name?  
 
-text_field(:username,"xpath~//UITextField")
-
-Below methods are automatically created
-username
-username_text?
-username=argument
-clear_username
-username_value
+>Below method is used to enter value in text field  
  
-Usage:
+    logical_name=argument  
 
-class Login
+>Below method is used to clear the value in the text field  
+
+    clear_logical_name  
+
+>Below method returns the value on the screen for this text field  
+
+    logical_name_value  
+
+
+####Example:
+
+>If I have a 'username' text field on the screen/page, I would define as below
+
+    text_field(:username,"xpath~//UITextField")  
+
+Below methods are automatically created  
+
+    username
+    username_text?
+    username=argument
+    clear_username
+    username_value  
+
+Usage example in a screen object  
+
+    class Login
  
     text_field(:username,"xpath~//UITextField")
 
@@ -67,4 +80,4 @@ class Login
               def value_username_text_field
                   username_value  # This will return the text of 'value' attribute.
               end
-end
+    end
