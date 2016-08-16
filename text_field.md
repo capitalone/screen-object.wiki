@@ -2,14 +2,16 @@
 
 text_field api should be used as below in screen objects.
 
-text_field(:logical_name,Locator)
+    text_field(:logical_name,Locator)
 
-logical_name is any name that you want to give to uniquely represent a button.
-Locator is the one that you want to give to uniquely identify the element on the page. Example : name, id, accessibility id ,xpath etc..
+>logical_name is a name to uniquely represent a button.  
 
-below methods are automatically created by using the above command
+>locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design.
 
-logical_name                                    # this method is used to get the text from text field
+####Below methods are automatically created by using the above command  
+
+>Below method is used to get the text from text field
+logical_name                                    # this 
 logical_name?                                  # this method checks for the existence of the text field. returns true or false.
 logical_name=argument                 # this method is used to enter value in text field
 clear_logical_name                         # this method is used to clear the value in the text field.
