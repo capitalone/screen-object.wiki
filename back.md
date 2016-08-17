@@ -6,7 +6,7 @@ back is a instance method
  
 ####Usage  
 
-> Note : It is a good practise to use instance method inside a DSL as below
+> Note : It is a good practise to use instance method inside a DSL 
 
       
  
