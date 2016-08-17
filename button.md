@@ -2,11 +2,11 @@ button api should be used as below in screen objects.
 
     button(:logical_name,locator)
 
->logical_name is a name to uniquely represent a button.  
+>logical_name is a name that uniquely represents a button.  
 
->locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design.  
+>locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design. For example, xpath locator should be defined as follows, "xpath~//UIButtonField".  
   
-####Below methods are automatically created by using the above command
+####Below methods are automatically created by using the above button method
   
 
 >below method is used to click the button  
@@ -21,32 +21,32 @@ button api should be used as below in screen objects.
                            
     logical_name_enabled?  
 
->below method checks if the button is enabled. returns text for value attribute.  
+>below method returns text for button's value attribute.  
  
     logical_name_value  
   
->below method scroll to the first element and click. (iOS Specific)  
+>below method scrolls to the first element and click. (iOS Specific)  
     
     logical_name_scroll  
               
->below method scroll to the first element with exact target  dynamic click on the element.(iOS Specific)  
+>below method first creates dynamic xpath and scrolls to the first element with exact dynamic xpath and clicks on the button.(iOS Specific)  
   
     logical_name_scroll_dynamic(text)  
   
->below method scroll to the first element with containing static text and click on the button.(Android Specific)  
+>below method scrolls to the first element containing target text and clicks on the button.(Android Specific)  
 
     logical_name_scroll_(text)  
 
  
->below method scroll to the first element with containing dynamic text and click on the button (Android Specific)  
+>below method first creates [dynamic xpath](https://github.com/) and scrolls to the first element containing the target text and clicks on the button (Android Specific)  
  
     logical_name_scroll_dynamic_(text)  
   
->below method scroll to the first element with exact dynamic text and click on the button (Android Specific)   
+>below method scroll to the first element with exact target text and click on the button (Android Specific)   
 
     logical_name_scroll_exact_(text)  
   
->below method scroll to the first element with exact dynamic text and click on the button (Android Specific)  
+>below method first creates dynamic xpath and scrolls to the first element with exact target text and clicks on the button (Android Specific)   
   
     logical_name_scroll_dynamic_exact_(text)  
 
