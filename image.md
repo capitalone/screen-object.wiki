@@ -1,5 +1,3 @@
-#WORK IN PROGRESS
-
 image api should be used as below in screen objects.  
 
 
@@ -9,16 +7,16 @@ image api should be used as below in screen objects.
 >logical_name is a name to uniquely represent a button.  
 
 
->locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design.  
+>locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design. For example, xpath locator should be defined as follows, "xpath~//UIImage".  
 
 
-####Below methods are automatically created by using the above command  
+####Below methods are automatically created by using the above image method.  
 
->Below method is used to click on image
+>Below method clicks on image
 
     logical_name  
 
->method checks for the existence of the image. returns true or false.  
+>Below method checks for the existence of the image. returns true or false.  
 
     logical_name?
  
@@ -41,7 +39,7 @@ Below methods are automatically created
  
     image(:logo_image,"xpath~//UIImage")
 
-          # DSL to click on capitalone Image logo.
+          # DSL to click on Image logo.
 
               def click_image
                   logo_image  # This method is used to click on image
