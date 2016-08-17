@@ -29,7 +29,7 @@ button api should be used as below in screen objects.
     
     logical_name_scroll  
               
->below method first creates dynamic xpath and scrolls to the first element with exact dynamic xpath and clicks on the button.(iOS Specific)  
+>below method first creates [dynamic xpath](https://github.com/capitalone/screen-object/wiki/dynamic-xpath) and scrolls to the first element with exact dynamic xpath and clicks on the button.(iOS Specific)  
   
     logical_name_scroll_dynamic(text)  
   
@@ -38,7 +38,7 @@ button api should be used as below in screen objects.
     logical_name_scroll_(text)  
 
  
->below method first creates [dynamic xpath](https://github.com/) and scrolls to the first element containing the target text and clicks on the button (Android Specific)  
+>below method first creates [dynamic xpath](https://github.com/capitalone/screen-object/wiki/dynamic-xpath) and scrolls to the first element containing the target text and clicks on the button (Android Specific)  
  
     logical_name_scroll_dynamic_(text)  
   
@@ -46,7 +46,7 @@ button api should be used as below in screen objects.
 
     logical_name_scroll_exact_(text)  
   
->below method first creates dynamic xpath and scrolls to the first element with exact target text and clicks on the button (Android Specific)   
+>below method first creates [dynamic xpath](https://github.com/capitalone/screen-object/wiki/dynamic-xpath) and scrolls to the first element with exact target text and clicks on the button (Android Specific)   
   
     logical_name_scroll_dynamic_exact_(text)  
 
