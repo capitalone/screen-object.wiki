@@ -1,5 +1,3 @@
-#WORK IN PROGRESS
-
 swipe is an instance method  
 
     swipe(start_x, start_y, end_x, end_y, touch_count, duration)  
