@@ -4,6 +4,7 @@ orientation is an instance method
 
 
 ####Two orientation instance methods are defined  
+  
 
 >landscape is a method that changes orientation to landscape mode
  
@@ -16,7 +17,7 @@ orientation is an instance method
  
  
  
- ####Usage  
+####Usage  
 
 > Note : It is a good practice to use instance method inside a DSL as below
 
