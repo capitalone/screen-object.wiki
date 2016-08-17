@@ -4,10 +4,13 @@ back is a instance method
 
      back
  
+####Usage  
+
+> Note : It is a good practise to use instance method inside a DSL as below
+
+      
  
  
  
  
  
-####Best Practices
-Always use this method in a DSL method inside screen object.
