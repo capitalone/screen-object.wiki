@@ -6,7 +6,11 @@ back is a instance method
  
 ####Usage  
 
-> Note : It is a good practise to use instance method inside a DSL 
+> Note : It is a good practise to use instance method inside a DSL as below
+
+    def tap_device_back
+         back
+    end
 
       
  
