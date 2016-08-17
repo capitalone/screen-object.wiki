@@ -1,28 +1,26 @@
-# WORK IN PROGRESS
-
 check box api should be used as below in screen objects.
 
-checkbox(:logical_name,Locator)
+checkbox(:logical_name,locator)
 
 >logical_name is a name to uniquely represent a button.  
 
->locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design.
+>locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design. For example, xpath locator should be defined as follows, "xpath~//UICheckBox".
 
 ####Below methods are automatically created by using the above command  
 
->this method is used to check the check box  
+>Below method is used to check the check box  
 
     check_logical_name  
 
->this method is used to uncheck the check box if it is already checked  
+>Below method is used to uncheck the check box if it is already checked  
           
     uncheck_logical_name  
 
->this method is used to check existence of check box. return true or false  
+>Below method is used to check existence of check box. return true or false  
 
     logical_name?  
 
->this method returns true or false based on if check box is checked or not  
+>Below method checks if the box is checked. returns true or false  
 
     logical_name_checked?
 
