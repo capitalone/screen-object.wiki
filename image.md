@@ -25,7 +25,7 @@ image api should be used as below in screen objects.
 
 If I have a 'logo' image on the screen, I would define as below:
 
->image(:logo_image,"xpath~//UIImage")  
+    image(:logo_image,"xpath~//UIImage")  
 
 Below methods are automatically created
 
