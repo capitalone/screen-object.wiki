@@ -10,6 +10,6 @@ swipe is an instance method
     #:end_y (int) — Where to end swiping, on the y axis. Default 0.
     #:duration (int) — How long the actual swipe takes to complete in milliseconds.
 
-####Best Practices  
+####Usage 
 
-Always use this method in a DSL method inside screen object.
+>Note : It is a good practice to use instance method inside a DSL
