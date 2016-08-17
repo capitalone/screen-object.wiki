@@ -16,7 +16,14 @@ orientation is an instance method
  
  
  
- 
-####Best Practices  
+ ####Usage  
 
-Always use this method in a DSL method inside screen object.
+> Note : It is a good practice to use instance method inside a DSL as below
+
+    def device_landscape
+         landscape
+    end
+
+     def device_portrait
+         portrait
+    end
