@@ -1,5 +1,3 @@
-# WORK IN PROGRESS
-
 >####Note
 The default synchronization/wait time/timeout is given in capabilities (appium.txt) during the session start up. Use below methods if you want to modify based on your needs.
 
