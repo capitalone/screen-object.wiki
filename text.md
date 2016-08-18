@@ -1,31 +1,32 @@
 text api should be used as below in screen objects.
 
-    text(:logical_name,Locator)
+    text(:logical_name,locator)
 
-logical_name is a name to uniquely represent a button.  
+>logical_name is a name to uniquely represent a button.
 
-locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design.  
+>locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design. For example, xpath locator should be defined as follows, "xpath~//UICheckBox".
 
 
-####Below methods are automatically created by using the above command  
+####Below methods are automatically created by using the above text method
   
->below method is used to click the text  
+>Below method is used to click the text  
   
     logical_name  
  
->below method checks for the existence of the text. returns true or false  
+>Below method checks for the existence of the text. returns true or false  
        
     logical_name?  
   
->this method returns the text on the screen. It is like get_text method  
+>Below method returns the text for the given text element 
                             
     logical_name_text  
 
->this method returns the value on the screen  
+>Below method returns the value for the given text element
                      
     logical_name_value  
 
->this method checks if the text that is sent as argument exists on the screen. Returns true or false
+>below method first creates [dynamic xpath](https://github.com/capitalone/screen-object/wiki/dynamic-xpath) and   
+ checks if the text (based on dynamic xpath locator strategy) that is sent as argument exists on the screen . returns true or false
                  
     logical_name_dynamic?(argument)  
 
@@ -33,7 +34,7 @@ locator could be name, id, accessibility id ,xpath etc.. locators are assigned t
 
 ####Example
 
-If I have a 'Welcome' text on the screen/page, assuming 'UITextField' as xpath, I would call the api/method as below
+If I have a 'Welcome' text on the screen, assuming 'UITextField' as xpath, I would call the api/method as below
 
 text(:welcome_text,"xpath~//UITextField")
 
@@ -74,13 +75,11 @@ Usage:
                   welcome_text_value  # This will return the text of 'value' attribute.
               end  
 
-
->suppose 'Welcome guest' text appears on the screen for non logged in user and it changes when user logged in on the screen and appears as 'Welcome <guest_name>'. this would be treated as dynamic text since it would be changing based on guest name.
    
-text(:welcome_guest,"xpath~//UITextField")
+    text(:welcome_guest,"xpath~//UITextField")
 
           # DSL to check if the text that is sent as argument exists on the screen. Returns true or false
-            def dynamic_welcome_guest(Welcome_<guest_name>)
-                  welcome_text_dynamic?(welcome_<guest_name>)  # This will return true or false based welcome text exists on the screen.
+            def dynamic_welcome_guest(Welcome_text)
+                  welcome_text_dynamic?(welcome_text)  # This will return true or false based welcome text exists on the screen.
               end
-end
+    end
