@@ -36,14 +36,19 @@ text api should be used as below in screen objects.
 
 If I have a 'Welcome' text on the screen, assuming 'UITextField' as xpath, I would call the api/method as below
 
-text(:welcome_text,"xpath~//UITextField")
+    text(:welcome_text,"xpath~//UITextField")
 
-Below  methods are automatically generated
-welcome_text
-welcome_text?
-welcome_text_text
-welcome_text_value
-welcome_text_dynamic?(text)
+####Below  methods are automatically generated
+    welcome_text  
+
+    welcome_text?  
+
+    welcome_text_text  
+
+    welcome_text_value  
+
+    welcome_text_dynamic?(text)  
+
  
 Usage:
 
