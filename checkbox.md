@@ -1,6 +1,6 @@
 check box api should be used as below in screen objects.
 
-checkbox(:logical_name,locator)
+    checkbox(:logical_name,locator)
 
 >logical_name is a name to uniquely represent a button.  
 
