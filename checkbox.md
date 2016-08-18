@@ -6,7 +6,9 @@ check box api should be used as below in screen objects.
 
 >locator could be name, id, accessibility id ,xpath etc.. locators are assigned to object by developers during design. For example, xpath locator should be defined as follows, "xpath~//UICheckBox".
 
-####Below methods are automatically created by using the above method  
+####Below methods are automatically created by using the above checkbox method
+
+
 
 >Below method is used to check the check box  
 
